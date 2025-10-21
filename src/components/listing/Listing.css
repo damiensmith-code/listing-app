@@ -1,0 +1,6 @@
+.listing-section{
+    flex: 9;/*occupy 9 parts from a total of 12 so sidebar occupies 3 parts*/
+    display: flex;
+    flex-wrap: wrap;/*tries to equally place children on same row and pushes the rest to the same row*/
+    margin: 20px;
+}

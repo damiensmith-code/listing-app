@@ -1,0 +1,52 @@
+.listing-item{
+    width: 250px;
+    margin: 0px 25px 45px 25px; /* top right bottom left */
+}
+
+.listing-image{
+    width: 100%;/* makes the image take the full width of its container which is 350px from listing-item*/
+    height: 280px;
+    object-fit: cover; /* ensures the image covers the entire area without distortion */
+    border-radius: 5px;
+
+}
+
+.listing-details{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+
+}
+
+.listing-category{
+    line-height: 25px;
+    margin: 15px 10px 0px 0px;
+    color: orangered;
+    cursor: pointer;
+}
+
+.listing-title{
+    font-size: 25px;
+    cursor: pointer;
+    font-family: "Raleway", sans-serif;
+    font-weight: 600;
+    margin-top: 6px;
+}
+
+.listing-location{
+    font-size: 15px;
+    color: orangered;
+    margin-top: 4px;
+}
+
+.listing-description{
+    color: rgb(238, 99, 49);
+    line-height: 22px;
+    margin-top: 6px;
+    overflow: hidden;
+    text-overflow: ellipsis;
+    display: -webkit-box;
+    -webkit-line-clamp: 3; /* Limit to 3 lines */
+    -webkit-box-orient: vertical;
+
+}

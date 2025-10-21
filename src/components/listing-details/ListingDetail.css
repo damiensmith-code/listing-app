@@ -1,0 +1,41 @@
+.listing-detail{
+    flex: 9;
+}
+
+.listing-detail-content{
+    padding: 20px 0px 20px 20px s;
+}
+
+.listing-detail-img{
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+
+.listing-detail-action{
+    float: right;
+    font-size: 25px;
+}
+
+.listing-detail-title{
+    text-align: center;
+    font-size: 27ps;
+    font-family: 'Ralway', sans-serif;
+    font-weight: 600;
+    margin: 10px 0px;/*margin on y-axis is 10px and x-axis 0px*/
+}
+
+.listing-detail-action-icon{
+    margin-left: 15px;
+    cursor: pointer;
+
+}
+
+.listing-detail-action-icon:first-child{ /*first child selector*/
+    color: red;
+}
+
+.listing-detail-action-icon:last-child{ /*last child selector*/
+    color: rgb(1, 92, 6);
+}

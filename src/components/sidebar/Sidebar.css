@@ -1,0 +1,72 @@
+.sidebar-section{
+    background-color: rgb(213, 183, 241);
+    flex: 3;/*occupies 3 parts from a total of 12 so listing occupies 9*/
+    margin: 20px;
+    padding-bottom: 32px;
+    border-radius: 15px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.sidebar-title{
+    text-transform: uppercase;
+    margin: 8px;
+    padding: 4px;
+    border-top: 1px solid red;
+    border-bottom: 1px solid red;
+    font-family: "Raleway", sans-serif;
+    line-height: 22px;
+    font-weight: 600;
+}
+
+
+.sidebar-subsection{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    
+}
+
+.sidebar-image{
+    width: 200px;
+    height: 200px;
+    object-fit: cover;
+    border-radius: 6px;
+}
+
+.sidebar-subsection >p {
+    /* margin: 15px;  */
+    padding: 20px;
+    text-align: center;
+}
+
+.sidebar-social-icons{
+    color: var(--primary-color);
+    margin-top: 12px;
+    width: 240px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+}
+
+.sidebar-social-icon{
+    margin-right: 10px;
+    cursor:pointer;
+    font-size:22px;
+}
+
+.sidebar-categories{
+    list-style: none;
+    margin-bottom: 15px;
+    
+}
+
+.sidebar-category{
+    display: inline-block;
+    width: 50%;
+    text-align: center;
+    margin-top: 12px;
+    cursor: pointer;
+}
