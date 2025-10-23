@@ -1,5 +1,8 @@
 import React from 'react'
 import './TopBar.css'
+import {NavLink} from 'react-router'
+
+
 // react component returns JSX markup
 function TopBar() {
   return (
@@ -12,10 +15,14 @@ function TopBar() {
         </div>
         <div className='topbar-center'>
             <ul className='topbar-list'>
-                <li className='topbar-list-item'>HOME</li>
+                <li className='topbar-list-item'>
+                 <NavLink to="/">HOME</NavLink>   
+                </li>
                 <li className='topbar-list-item'>ABOUT</li>
                 <li className='topbar-list-item'>CONTACT</li>
-                <li className='topbar-list-item'>CREATE LISTING</li>
+                <li className='topbar-list-item'>
+                 <NavLink to="/create">CREATE LISTING</NavLink>   
+                </li>
                 <li className='topbar-list-item'>LOGOUT</li>
 
             </ul>

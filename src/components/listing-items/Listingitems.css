@@ -8,6 +8,7 @@
     height: 280px;
     object-fit: cover; /* ensures the image covers the entire area without distortion */
     border-radius: 5px;
+    
 
 }
 

@@ -3,7 +3,7 @@
 }
 
 .listing-detail-content{
-    padding: 20px 0px 20px 20px s;
+    padding: 20px 0px 20px 20px ;/*top right bottom left*/
 }
 
 .listing-detail-img{
@@ -38,4 +38,25 @@
 
 .listing-detail-action-icon:last-child{ /*last child selector*/
     color: rgb(1, 92, 6);
+}
+
+.listing-detail-meta-info{
+    display: flex;
+    justify-content: space-between; /*equal space between items*/
+    font-size: 18px;
+    color: gray;
+    margin-bottom: 20px;
+}
+
+.listing-detail-description{
+    line-height: 24px;/*vertical space between two lines*/
+    font-size: 16px;
+    color: rgb(92, 88, 88);
+}
+
+.listing-detail-description::first-letter{
+    margin-left: 15px;
+    font-size: 26px;
+    font-weight: 600;
+    color: green;
 }
